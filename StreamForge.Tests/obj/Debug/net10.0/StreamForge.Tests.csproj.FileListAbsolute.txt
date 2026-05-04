@@ -1,0 +1,1092 @@
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\.msCoverageSourceRootsMapping_StreamForge.Tests
+D:\StreamForge\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.csproj.AssemblyReference.cache
+D:\StreamForge\StreamForge.Tests\obj\Debug\net10.0\MvcTestingAppManifest.json
+D:\StreamForge\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.GeneratedMSBuildEditorConfig.editorconfig
+D:\StreamForge\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.AssemblyInfoInputs.cache
+D:\StreamForge\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.AssemblyInfo.cs
+D:\StreamForge\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.csproj.CoreCompileInputs.cache
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\testhost.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\StreamForge.deps.json
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\StreamForge.runtimeconfig.json
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\appsettings.Development.json
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\appsettings.json
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\StreamForge.staticwebassets.runtime.json
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\StreamForge.staticwebassets.endpoints.json
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\StreamForge.exe
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\testhost.exe
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\MvcTestingAppManifest.json
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\xunit.runner.visualstudio.testadapter.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\xunit.runner.reporters.netcoreapp10.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\xunit.runner.utility.netcoreapp10.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\StreamForge.Tests.deps.json
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\StreamForge.Tests.runtimeconfig.json
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\StreamForge.Tests.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\StreamForge.Tests.pdb
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Antiforgery.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.BearerToken.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Cookies.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Core.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.OAuth.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authorization.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authorization.Policy.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Authorization.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Endpoints.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Forms.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Server.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Web.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Connections.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.CookiePolicy.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cors.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.Extensions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.HealthChecks.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HostFiltering.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Html.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Connections.Common.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Connections.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Extensions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Features.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Results.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpLogging.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpOverrides.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpsPolicy.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Identity.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Localization.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Localization.Routing.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Metadata.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Core.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Cors.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Xml.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Localization.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Razor.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.RazorPages.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.OutputCaching.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.RateLimiting.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Razor.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Razor.Runtime.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.RequestDecompression.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCaching.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCompression.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Rewrite.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Routing.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Routing.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.HttpSys.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.IIS.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.IISIntegration.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Session.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Common.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Core.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.StaticAssets.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.StaticFiles.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.WebSockets.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.WebUtilities.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.CSharp.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Caching.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Caching.Memory.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Binder.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Ini.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Json.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.KeyPerFile.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Xml.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.DependencyInjection.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Features.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Composite.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Physical.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Hosting.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Http.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Identity.Core.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Identity.Stores.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Localization.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Localization.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Configuration.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Console.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Debug.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.EventLog.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.EventSource.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.TraceSource.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.ObjectPool.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.DataAnnotations.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Primitives.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Validation.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.WebEncoders.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.JSInterop.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Net.Http.Headers.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.VisualBasic.Core.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.VisualBasic.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Win32.Primitives.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Win32.Registry.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\mscorlib.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\netstandard.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.AppContext.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Buffers.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Collections.Concurrent.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Collections.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Collections.Immutable.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Collections.NonGeneric.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Collections.Specialized.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.ComponentModel.Annotations.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.ComponentModel.DataAnnotations.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.ComponentModel.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.ComponentModel.EventBasedAsync.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.ComponentModel.Primitives.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.ComponentModel.TypeConverter.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Configuration.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Console.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Core.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Data.Common.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Data.DataSetExtensions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Data.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.Contracts.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.Debug.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.DiagnosticSource.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.EventLog.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.FileVersionInfo.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.Process.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.StackTrace.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.TextWriterTraceListener.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.Tools.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.TraceSource.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.Tracing.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Drawing.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Drawing.Primitives.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Dynamic.Runtime.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Formats.Asn1.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Formats.Cbor.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Formats.Tar.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Globalization.Calendars.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Globalization.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Globalization.Extensions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.Compression.Brotli.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.Compression.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.Compression.FileSystem.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.Compression.ZipFile.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.FileSystem.AccessControl.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.FileSystem.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.FileSystem.DriveInfo.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.FileSystem.Primitives.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.FileSystem.Watcher.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.IsolatedStorage.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.MemoryMappedFiles.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.Pipelines.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.Pipes.AccessControl.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.Pipes.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.UnmanagedMemoryStream.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Linq.AsyncEnumerable.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Linq.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Linq.Expressions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Linq.Parallel.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Linq.Queryable.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Memory.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Http.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Http.Json.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.HttpListener.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Mail.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.NameResolution.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.NetworkInformation.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Ping.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Primitives.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Quic.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Requests.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Security.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.ServerSentEvents.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.ServicePoint.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Sockets.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.WebClient.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.WebHeaderCollection.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.WebProxy.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.WebSockets.Client.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.WebSockets.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Numerics.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Numerics.Vectors.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.ObjectModel.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.DispatchProxy.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.Emit.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.Emit.ILGeneration.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.Emit.Lightweight.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.Extensions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.Metadata.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.Primitives.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.TypeExtensions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Resources.Reader.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Resources.ResourceManager.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Resources.Writer.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.CompilerServices.Unsafe.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.CompilerServices.VisualC.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Extensions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Handles.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.InteropServices.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.InteropServices.JavaScript.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Intrinsics.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Loader.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Numerics.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Serialization.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Serialization.Formatters.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Serialization.Json.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Serialization.Primitives.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Serialization.Xml.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.AccessControl.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Claims.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.Algorithms.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.Cng.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.Csp.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.Encoding.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.OpenSsl.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.Primitives.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.X509Certificates.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.Xml.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Principal.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Principal.Windows.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.SecureString.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.ServiceModel.Web.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.ServiceProcess.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Text.Encoding.CodePages.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Text.Encoding.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Text.Encoding.Extensions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Text.Encodings.Web.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Text.Json.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Text.RegularExpressions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.AccessControl.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Channels.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Overlapped.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.RateLimiting.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Tasks.Dataflow.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Tasks.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Tasks.Extensions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Tasks.Parallel.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Thread.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.ThreadPool.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Timer.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Transactions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Transactions.Local.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.ValueTuple.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Web.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Web.HttpUtility.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Windows.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.Linq.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.ReaderWriter.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.Serialization.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.XDocument.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.XmlDocument.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.XmlSerializer.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.XPath.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.XPath.XDocument.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\refs\WindowsBase.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Azure.Core.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Azure.Identity.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Humanizer.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.Testing.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.AspNetCore.TestHost.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.InMemory.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.TestPlatform.CoreUtilities.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.TestPlatform.Utilities.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\System.ClientModel.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\System.CodeDom.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\System.Memory.Data.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\xunit.abstractions.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\xunit.assert.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\xunit.core.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\xunit.execution.dotnet.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\StreamForge.dll
+D:\StreamForge\StreamForge.Tests\bin\Debug\net10.0\StreamForge.pdb
+D:\StreamForge\StreamForge.Tests\obj\Debug\net10.0\StreamFo.4433F593.Up2Date
+D:\StreamForge\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.dll
+D:\StreamForge\StreamForge.Tests\obj\Debug\net10.0\refint\StreamForge.Tests.dll
+D:\StreamForge\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.pdb
+D:\StreamForge\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.genruntimeconfig.cache
+D:\StreamForge\StreamForge.Tests\obj\Debug\net10.0\ref\StreamForge.Tests.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\.msCoverageSourceRootsMapping_StreamForge.Tests
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\appsettings.Development.json
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\appsettings.json
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\StreamForge.staticwebassets.endpoints.json
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\testhost.exe
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\testhost.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\xunit.runner.visualstudio.testadapter.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\xunit.runner.reporters.netcoreapp10.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\xunit.runner.utility.netcoreapp10.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\StreamForge.deps.json
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\StreamForge.runtimeconfig.json
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\StreamForge.staticwebassets.runtime.json
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\StreamForge.exe
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\MvcTestingAppManifest.json
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\StreamForge.Tests.deps.json
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\StreamForge.Tests.runtimeconfig.json
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\StreamForge.Tests.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\StreamForge.Tests.pdb
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Antiforgery.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.BearerToken.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Cookies.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Core.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.OAuth.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authorization.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authorization.Policy.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Authorization.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Endpoints.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Forms.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Server.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Web.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Connections.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.CookiePolicy.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cors.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.Extensions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.HealthChecks.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HostFiltering.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Html.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Connections.Common.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Connections.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Extensions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Features.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Results.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpLogging.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpOverrides.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpsPolicy.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Identity.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Localization.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Localization.Routing.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Metadata.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Core.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Cors.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Xml.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Localization.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Razor.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.RazorPages.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.OutputCaching.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.RateLimiting.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Razor.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Razor.Runtime.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.RequestDecompression.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCaching.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCompression.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Rewrite.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Routing.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Routing.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.HttpSys.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.IIS.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.IISIntegration.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Session.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Common.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Core.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.StaticAssets.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.StaticFiles.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.WebSockets.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.AspNetCore.WebUtilities.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.CSharp.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Caching.Memory.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Binder.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Ini.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Json.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.KeyPerFile.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Xml.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.DependencyInjection.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Features.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Composite.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Hosting.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Http.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Identity.Core.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Identity.Stores.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Localization.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Localization.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Configuration.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Console.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Debug.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.EventLog.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.EventSource.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.TraceSource.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.ObjectPool.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.DataAnnotations.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Primitives.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.Validation.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Extensions.WebEncoders.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.JSInterop.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Net.Http.Headers.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.VisualBasic.Core.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.VisualBasic.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Win32.Primitives.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\Microsoft.Win32.Registry.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\mscorlib.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\netstandard.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.AppContext.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Buffers.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Collections.Concurrent.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Collections.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Collections.Immutable.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Collections.NonGeneric.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Collections.Specialized.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.ComponentModel.Annotations.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.ComponentModel.DataAnnotations.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.ComponentModel.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.ComponentModel.EventBasedAsync.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.ComponentModel.Primitives.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.ComponentModel.TypeConverter.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Configuration.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Console.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Core.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Data.Common.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Data.DataSetExtensions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Data.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.Contracts.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.Debug.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.DiagnosticSource.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.EventLog.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.FileVersionInfo.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.Process.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.StackTrace.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.TextWriterTraceListener.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.Tools.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.TraceSource.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Diagnostics.Tracing.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Drawing.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Drawing.Primitives.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Dynamic.Runtime.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Formats.Asn1.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Formats.Cbor.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Formats.Tar.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Globalization.Calendars.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Globalization.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Globalization.Extensions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.Compression.Brotli.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.Compression.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.Compression.FileSystem.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.Compression.ZipFile.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.FileSystem.AccessControl.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.FileSystem.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.FileSystem.DriveInfo.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.FileSystem.Primitives.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.FileSystem.Watcher.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.IsolatedStorage.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.MemoryMappedFiles.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.Pipelines.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.Pipes.AccessControl.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.Pipes.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.IO.UnmanagedMemoryStream.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Linq.AsyncEnumerable.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Linq.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Linq.Expressions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Linq.Parallel.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Linq.Queryable.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Memory.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Http.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Http.Json.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.HttpListener.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Mail.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.NameResolution.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.NetworkInformation.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Ping.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Primitives.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Quic.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Requests.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Security.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.ServerSentEvents.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.ServicePoint.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.Sockets.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.WebClient.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.WebHeaderCollection.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.WebProxy.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.WebSockets.Client.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Net.WebSockets.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Numerics.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Numerics.Vectors.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.ObjectModel.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.DispatchProxy.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.Emit.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.Emit.ILGeneration.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.Emit.Lightweight.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.Extensions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.Metadata.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.Primitives.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Reflection.TypeExtensions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Resources.Reader.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Resources.ResourceManager.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Resources.Writer.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.CompilerServices.Unsafe.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.CompilerServices.VisualC.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Extensions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Handles.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.InteropServices.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.InteropServices.JavaScript.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Intrinsics.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Loader.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Numerics.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Serialization.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Serialization.Formatters.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Serialization.Json.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Serialization.Primitives.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Runtime.Serialization.Xml.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.AccessControl.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Claims.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.Algorithms.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.Cng.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.Csp.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.Encoding.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.OpenSsl.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.Primitives.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.X509Certificates.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Cryptography.Xml.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Principal.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.Principal.Windows.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Security.SecureString.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.ServiceModel.Web.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.ServiceProcess.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Text.Encoding.CodePages.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Text.Encoding.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Text.Encoding.Extensions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Text.Encodings.Web.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Text.Json.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Text.RegularExpressions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.AccessControl.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Channels.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Overlapped.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.RateLimiting.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Tasks.Dataflow.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Tasks.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Tasks.Extensions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Tasks.Parallel.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Thread.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.ThreadPool.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Threading.Timer.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Transactions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Transactions.Local.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.ValueTuple.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Web.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Web.HttpUtility.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Windows.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.Linq.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.ReaderWriter.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.Serialization.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.XDocument.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.XmlDocument.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.XmlSerializer.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.XPath.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\System.Xml.XPath.XDocument.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\refs\WindowsBase.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Azure.Core.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Azure.Identity.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Humanizer.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.Testing.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.AspNetCore.TestHost.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.InMemory.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.TestPlatform.CoreUtilities.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.TestPlatform.Utilities.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\System.ClientModel.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\System.CodeDom.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\System.Memory.Data.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\xunit.abstractions.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\xunit.assert.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\xunit.core.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\xunit.execution.dotnet.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\StreamForge.dll
+D:\Forge Agents v1\StreamForge.Tests\bin\Debug\net10.0\StreamForge.pdb
+D:\Forge Agents v1\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.csproj.AssemblyReference.cache
+D:\Forge Agents v1\StreamForge.Tests\obj\Debug\net10.0\MvcTestingAppManifest.json
+D:\Forge Agents v1\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.GeneratedMSBuildEditorConfig.editorconfig
+D:\Forge Agents v1\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.AssemblyInfoInputs.cache
+D:\Forge Agents v1\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.AssemblyInfo.cs
+D:\Forge Agents v1\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.csproj.CoreCompileInputs.cache
+D:\Forge Agents v1\StreamForge.Tests\obj\Debug\net10.0\StreamFo.4433F593.Up2Date
+D:\Forge Agents v1\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.dll
+D:\Forge Agents v1\StreamForge.Tests\obj\Debug\net10.0\refint\StreamForge.Tests.dll
+D:\Forge Agents v1\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.pdb
+D:\Forge Agents v1\StreamForge.Tests\obj\Debug\net10.0\StreamForge.Tests.genruntimeconfig.cache
+D:\Forge Agents v1\StreamForge.Tests\obj\Debug\net10.0\ref\StreamForge.Tests.dll

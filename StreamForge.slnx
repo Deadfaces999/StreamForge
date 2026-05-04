@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StreamForge/StreamForge.csproj" />
+  <Project Path="StreamForge.Tests/StreamForge.Tests.csproj" />
+</Solution>

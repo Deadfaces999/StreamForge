@@ -1,0 +1,136 @@
+@page "/Account/Manage/AuditLog"
+@using Microsoft.AspNetCore.Identity
+@using StreamForge.Data
+@using StreamForge.Services
+
+@inject AuditLogService AuditLogService
+@inject UserManager<ApplicationUser> UserManager
+@inject IdentityRedirectManager RedirectManager
+
+<PageTitle>Audit Log</PageTitle>
+
+<h3>Audit Log</h3>
+<StatusMessage />
+
+<div class="row mb-3">
+    <div class="col-md-8">
+        <div class="row g-2 align-items-end">
+            <div class="col-auto">
+                <label class="form-label">From</label>
+                <input type="date" class="form-control" @bind="filterFromDate" @bind:format="yyyy-MM-dd" />
+            </div>
+            <div class="col-auto">
+                <label class="form-label">To</label>
+                <input type="date" class="form-control" @bind="filterToDate" @bind:format="yyyy-MM-dd" />
+            </div>
+            <div class="col-auto">
+                <label class="form-label">Action</label>
+                <input type="text" class="form-control" placeholder="Filter by action" @bind="filterAction" />
+            </div>
+            <div class="col-auto">
+                <button class="btn btn-primary" @onclick="ApplyFiltersAsync">Apply Filters</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mb-3">
+    <form action="Account/Manage/ExportAuditLog" method="post">
+        <AntiforgeryToken />
+        <input type="hidden" name="from" value="@FilterFromDateValue" />
+        <input type="hidden" name="to" value="@FilterToDateValue" />
+        <input type="hidden" name="action" value="@FilterActionValue" />
+        <div class="row g-2 align-items-end">
+            <div class="col-auto">
+                <label class="form-label">Format</label>
+                <select class="form-select" name="format" @bind="exportFormat">
+                    <option value="json">JSON</option>
+                    <option value="csv">CSV</option>
+                </select>
+            </div>
+            <div class="col-auto">
+                <button class="btn btn-secondary" type="submit">Export</button>
+            </div>
+        </div>
+    </form>
+</div>
+
+@if (logs.Count == 0)
+{
+    <p>No audit log entries found.</p>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-striped table-sm">
+            <thead>
+                <tr>
+                    <th>Timestamp</th>
+                    <th>Action</th>
+                    <th>Entity Type</th>
+                    <th>Entity ID</th>
+                    <th>IP Address</th>
+                    <th>Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (StreamForge.Data.AuditLog log in logs)
+                {
+                    <tr>
+                        <td>@log.Timestamp.ToString("yyyy-MM-dd HH:mm:ss UTC")</td>
+                        <td>@log.Action</td>
+                        <td>@log.EntityType</td>
+                        <td>@log.EntityId</td>
+                        <td>@log.IpAddress</td>
+                        <td>@log.Details</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+
+@code {
+    private IReadOnlyList<StreamForge.Data.AuditLog> logs = [];
+    private string? filterAction;
+    private DateTime? filterFromDate;
+    private DateTime? filterToDate;
+    private string exportFormat = "json";
+    private ApplicationUser? user;
+
+    private string FilterFromDateValue => filterFromDate?.ToString("yyyy-MM-dd") ?? string.Empty;
+    private string FilterToDateValue => filterToDate?.ToString("yyyy-MM-dd") ?? string.Empty;
+    private string FilterActionValue => filterAction ?? string.Empty;
+
+    [CascadingParameter]
+    private HttpContext HttpContext { get; set; } = default!;
+
+    protected override async Task OnInitializedAsync()
+    {
+        user = await UserManager.GetUserAsync(HttpContext.User);
+        if (user is null)
+        {
+            RedirectManager.RedirectToWithStatus(
+                "Account/InvalidUser",
+                $"Error: Unable to load user with ID '{UserManager.GetUserId(HttpContext.User)}'.",
+                HttpContext);
+            return;
+        }
+        await LoadLogsAsync();
+    }
+
+    private async Task LoadLogsAsync()
+    {
+        var userId = await UserManager.GetUserIdAsync(user!);
+        logs = await AuditLogService.GetLogsAsync(
+            userId: userId,
+            from: filterFromDate.HasValue ? new DateTimeOffset(filterFromDate.Value, TimeSpan.Zero) : null,
+            to: filterToDate.HasValue ? new DateTimeOffset(filterToDate.Value, TimeSpan.Zero) : null,
+            action: filterAction);
+    }
+
+    private async Task ApplyFiltersAsync()
+    {
+        await LoadLogsAsync();
+    }
+}
